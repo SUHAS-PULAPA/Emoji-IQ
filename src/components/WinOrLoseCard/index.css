@@ -1,0 +1,36 @@
+.cont33 {
+  padding: 28px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  height: 80vh;
+  font-family: roboto;
+}
+.cont331 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-right: 30px;
+  color: #ffffff;
+  font-size: xx-large;
+}
+.imgg {
+  width: 45vw;
+  height: 50vh;
+}
+.butn {
+  background-color: #ffce27;
+  color: #3d3d3d;
+  padding: 10px;
+  border-radius: 10px;
+  width: 200px;
+  height: 60px;
+  font-size: x-large;
+}
+.scre {
+  color: #6a59ff;
+  font-weight: bold;
+}

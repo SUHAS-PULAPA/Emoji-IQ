@@ -1,0 +1,28 @@
+.cont11 {
+  background: linear-gradient(to right, #9796f0, #fbc7d4);
+  padding: 20px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+p {
+  margin-left: 10px;
+  margin-right: 10px;
+}
+img {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+.cont111 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cont112 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
